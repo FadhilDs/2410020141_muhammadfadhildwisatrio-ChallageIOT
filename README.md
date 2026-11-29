@@ -8,7 +8,7 @@ Challenge Pertemuan 10: mengintegrasikan **Node-RED Dashboard** sebagai antarmuk
 | **NIM** | 2410020141 |
 | **Broker** | `broker.emqx.io:1883` (publik, tanpa TLS) |
 | **Simulator** | [Wokwi](https://wokwi.com) |
-| **Link project Wokwi** | [GANTI DENGAN LINK WOKWI](https://wokwi.com/projects/ISI_ID_PROJECT) |
+| **Link project Wokwi** | https://wokwi.com/projects/482026283154672641 |
 
 ---
 

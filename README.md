@@ -131,15 +131,18 @@ Semua topik memakai prefiks `iot/2410020141/`.
 
 **Dashboard Node-RED**
 
-![Dashboard](screenshot/Dashboard-suhu.png)
+![Dashboard](<img width="1363" height="599" alt="Dashboard-suhu" src="https://github.com/user-attachments/assets/056f2455-197f-49e4-a9dc-aca9c05d70d0" />
+)
 
 **Flow Node-RED**
 
-![Flow Node-RED](screenshot/Node-red.png)
+![Flow Node-RED](<img width="1364" height="600" alt="Node-red" src="https://github.com/user-attachments/assets/a2142d38-8c0e-47b1-816c-03935fea0ad2" />
+)
 
 **Simulasi Wokwi dan Serial Monitor**
 
-![Wokwi](screenshot/WOKWI.png)
+![Wokwi](<img width="1360" height="602" alt="WOKWI" src="https://github.com/user-attachments/assets/af1f0856-99d1-409f-915f-71a6c583fe38" />
+)
 
 ## Video Demo
 

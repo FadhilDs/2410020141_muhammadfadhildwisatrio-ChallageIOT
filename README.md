@@ -131,19 +131,22 @@ Semua topik memakai prefiks `iot/2410020141/`.
 
 **Dashboard Node-RED**
 
-![Dashboard](screenshot/Dashboard-suhu.png)
+![Dashboard](<img width="1363" height="599" alt="Dashboard-suhu" src="https://github.com/user-attachments/assets/636438c4-a48c-48f9-bcbe-e1362ef6633b" />
+)
 
 **Flow Node-RED**
 
-![Flow Node-RED](screenshot/Node-red.png)
+![Flow Node-RED](<img width="1364" height="600" alt="Node-red" src="https://github.com/user-attachments/assets/1a685034-42b6-46bd-adb7-5f6b40c3c6b0" />
+)
 
 **Simulasi Wokwi dan Serial Monitor**
 
-![Wokwi](screenshot/WOKWI.png)
+![Wokwi](<img width="1360" height="602" alt="WOKWI" src="https://github.com/user-attachments/assets/9c10cc58-6b17-4b2a-bc0b-7ce1e295fbcf" />
+)
 
 ## Video Demo
 
-[Tonton video demo](video/2026-11-29%2020-55-39.mp4) (maks. 2 menit): suhu berubah di dashboard, switch ON lalu perangkat menyala, switch OFF lalu padam.
+[Tonton video demo](demo_Control.mp4) (maks. 2 menit): suhu berubah di dashboard, switch ON lalu perangkat menyala, switch OFF lalu padam.
 
 ## Kendala dan Solusi
 

@@ -141,7 +141,7 @@ Semua topik memakai prefiks `iot/2410020141/`.
 
 **Simulasi Wokwi dan Serial Monitor**
 
-![Wokwi](<img width="1360" height="602" alt="WOKWI" src="https://github.com/user-attachments/assets/af1f0856-99d1-409f-915f-71a6c583fe38" />
+![Wokwi](<img width="1363" height="599" alt="Dashboard-suhu" src="https://github.com/user-attachments/assets/17e69a0a-3292-4de2-8af0-8a6e8e9d63b9" />
 )
 
 ## Video Demo

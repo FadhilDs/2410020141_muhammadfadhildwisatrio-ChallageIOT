@@ -139,7 +139,7 @@ Semua topik memakai prefiks `iot/2410020141/`.
 
 **Simulasi Wokwi dan Serial Monitor**
 
-![Wokwi](WOKWI.png)
+![Wokwi](2410020141_Muhammad Fadhil Dwi Satrio_Challange/screenshot/WOKWI.png)
 
 ## Video Demo
 

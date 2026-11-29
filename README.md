@@ -131,7 +131,7 @@ Semua topik memakai prefiks `iot/2410020141/`.
 
 **Dashboard Node-RED**
 
-![Dashboard](<Dashboard-suhu.png)
+![Dashboard](Dashboard-suhu.png)
 
 **Flow Node-RED**
 
@@ -139,7 +139,7 @@ Semua topik memakai prefiks `iot/2410020141/`.
 
 **Simulasi Wokwi dan Serial Monitor**
 
-![Wokwi]WOKWI.png
+![Wokwi] (WOKWI.png)
 
 ## Video Demo
 
